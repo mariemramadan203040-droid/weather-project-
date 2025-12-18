@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогноз погоды</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <div class="search-box">
+            <input type="text" placeholder="Введите ваш город..." id="city-input">
+            <button class="location-btn"><i class="fa-solid fa-location-crosshairs"></i></button>
+        </div>
+
+        <div class="main-info">
+            <div class="weather-icon">
+                <img src="Frame 11.png" alt="icon">
+            </div>
+            <h1 class="temp"></h1>
+            <p class="status">Облачно</p>
+        </div>
+
+        <div class="forecast">
+            <div class="hour-item">
+                <span class="time"></span>
+                <img src="Frame 7.png" alt="icon">
+                <span class="small-temp"></span>
+            </div>
+            <div class="hour-item">
+                <span class="time"></span>
+                <img src="Frame 8.png" alt="icon">
+                <span class="small-temp"></span>
+            </div>
+            <div class="hour-item">
+                <span class="time"></span>
+                <img src="Frame 9.png" alt="icon">
+                <span class="small-temp"></span>
+            </div>
+            <div class="hour-item">
+                <span class="time"></span>
+                <img src="Frame 10.png" alt="icon">
+                <span class="small-temp"></span>
+            </div>
+            <div class="hour-item">
+                <span class="time"></span>
+                <img src="Frame 11.png" alt="icon">
+                <span class="small-temp"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>

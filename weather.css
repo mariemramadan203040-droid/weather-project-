@@ -1,0 +1,87 @@
+body {
+    background-color: #6a00ff; /* اللون البنفسجي من الصورة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.weather-card {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+.location-btn {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+.main-info .weather-icon img {
+    width: 130px;
+}
+
+.temp {
+    font-size: 3.5rem;
+    margin: 10px 0;
+    color: #1a1a1a;
+}
+
+.status {
+    color: #333;
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.forecast {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+}
+
+.hour-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hour-item .time {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hour-item img {
+    width: 35px;
+    margin-bottom: 8px;
+}
+
+.small-temp {
+    font-size: 12px;
+    color: #666;
+}
